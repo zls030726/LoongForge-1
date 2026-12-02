@@ -1,5 +1,7 @@
 <h1 align="center">Vision-Language-Delta-Action: Learning Compact Deltas as Actionable Transition Interfaces for Robotic Manipulation</h1>
 
+<h3 align="center">🎉 AAAI 2027 🎉</h3>
+
 <p align="center">
   Lingsen Zhang<sup>1,2,*</sup> &nbsp;·&nbsp;
   Wei Li<sup>1,2,*</sup> &nbsp;·&nbsp;
@@ -32,6 +34,14 @@ world-conditioned action prediction, using V-JEPA 2 visual representations to
 learn latent changes and future features, and jointly trains the action policy
 with an auxiliary alignment objective. This project provides the two-stage
 training and evaluation recipe, built on [LoongForge](../../README.md).
+
+## News
+
+- 🎉 VLDA has been accepted to **AAAI 2027**!
+- 🤗 Our [LIBERO model weights](https://huggingface.co/LoongForge/LoongForge-VLDA-LIBERO) are now available!
+- 💻 The [VLDA training and evaluation code](https://github.com/baidu-baige/LoongForge/tree/master/cookbook/loongforge-vlda) is now open source!
+
+⭐ Give [LoongForge](https://github.com/baidu-baige/LoongForge) a star, and [download the model weights](https://huggingface.co/LoongForge/LoongForge-VLDA-LIBERO) to try VLDA!
 
 ## Framework
 
